@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | KINGS Educational Literacy Skills</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hamburger -->
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+    </button>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <img src="logo.jpg" alt="KINGS Logo">
+            <h2>Kings Educational<br>Literacy Skills</h2>
+        </div>
+        <nav>
+            <a href="index.html" class="active"><span class="icon">🏠</span> Home</a>
+            <a href="about.html"><span class="icon">📖</span> About</a>
+            <a href="vision.html"><span class="icon">🎯</span> Vision & Mission</a>
+            <a href="principles.html"><span class="icon">⭐</span> Guiding Principles</a>
+            <a href="methodology.html"><span class="icon">🔬</span> Methodology</a>
+            <a href="ownership.html"><span class="icon">🏛️</span> Ownership</a>
+            <a href="contact.html"><span class="icon">📞</span> Contact</a>
+        </nav>
+        <div class="sidebar-footer">
+            &copy; 2025 Kings Educational Literacy Skills
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Welcome to <span>Kings Educational</span> Literacy Skills</h1>
+                <p class="slogan">✦ Excellence in Learning, Power in Literacy ✦</p>
+                <p>Empowering individuals with essential literacy and information skills for academic success and lifelong learning.</p>
+                <a href="about.html" class="btn">Discover More</a>
+            </div>
+        </section>
+
+        <!-- Literacy Note -->
+        <div class="section">
+            <h2>What Are Literacy Skills?</h2>
+            <p>Literacy skills refer to the abilities needed to read, write, understand, and communicate effectively in different contexts. These skills go beyond just recognizing words — they involve interpreting meaning, thinking critically, and using information appropriately.</p>
+            <p>At the basic level, literacy includes <strong>reading</strong> (understanding written text), <strong>writing</strong> (expressing ideas clearly), <strong>listening</strong>, and <strong>speaking</strong>. Together, these form the foundation for learning in school and everyday communication.</p>
+
+            <h2 style="margin-top: 30px;">Types of Literacy in Today's World</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">💻</div>
+                    <h3>Digital Literacy</h3>
+                    <p>The ability to use technology and online information effectively in daily life and work.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔍</div>
+                    <h3>Information Literacy</h3>
+                    <p>The skill of finding, evaluating, and using information properly from various sources.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📺</div>
+                    <h3>Media Literacy</h3>
+                    <p>Understanding and critically analyzing messages from media sources and platforms.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Literacy Matters -->
+        <div class="section">
+            <h2>Why Literacy Skills Matter</h2>
+            <p>Strong literacy skills help individuals thrive in every area of life:</p>
+            <ul>
+                <li>Perform better academically</li>
+                <li>Communicate ideas clearly and confidently</li>
+                <li>Think critically and solve problems</li>
+                <li>Participate actively in society</li>
+            </ul>
+            <p>Literacy skills are essential for personal development, education, and success in modern life. They are the foundation upon which all other learning is built.</p>
+            <a href="about.html" class="btn" style="margin-top: 10px;">Learn About Us</a>
+        </div>
+
+        <div class="footer">
+            &copy; 2025 <span>Kings Educational Literacy Skills</span>. All rights reserved.
+        </div>
+
+    </main>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('overlay');
+
+        hamburger.addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        });
+
+        overlay.addEventListener('click', () => {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('active');
+        });
+    </script>
+
+</body>
+</html>

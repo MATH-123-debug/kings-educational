@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methodology | KINGS Educational Literacy Skills</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+    </button>
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <img src="logo.jpg" alt="KINGS Logo">
+            <h2>Kings Educational<br>Literacy Skills</h2>
+        </div>
+        <nav>
+            <a href="index.html"><span class="icon">🏠</span> Home</a>
+            <a href="about.html"><span class="icon">📖</span> About</a>
+            <a href="vision.html"><span class="icon">🎯</span> Vision & Mission</a>
+            <a href="principles.html"><span class="icon">⭐</span> Guiding Principles</a>
+            <a href="methodology.html" class="active"><span class="icon">🔬</span> Methodology</a>
+            <a href="ownership.html"><span class="icon">🏛️</span> Ownership</a>
+            <a href="contact.html"><span class="icon">📞</span> Contact</a>
+        </nav>
+        <div class="sidebar-footer">
+            &copy; 2025 Kings Educational Literacy Skills
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <div class="page-header">
+            <h1>Methodology</h1>
+            <p>How we teach and develop literacy skills</p>
+        </div>
+
+        <div class="section">
+            <h2>Our Approach</h2>
+            <p>The methodology of KINGS Educational Literacy Skills is designed to develop learners' ability to access, evaluate, and effectively use information through structured, learner-centered, and practical approaches.</p>
+        </div>
+
+        <div class="section">
+            <h2>Learner-Centered Approach</h2>
+            <p>The program adopts a participatory teaching style where learners are actively involved. This ensures that students are not passive recipients but active participants in the learning process.</p>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">💬</div>
+                    <h3>Group Discussions</h3>
+                    <p>Learners engage in structured group conversations to share ideas and build understanding together.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">❓</div>
+                    <h3>Interactive Questioning</h3>
+                    <p>Critical thinking is encouraged through guided questioning that challenges learners to think deeper.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🤝</div>
+                    <h3>Collaborative Learning</h3>
+                    <p>Team-based activities that promote cooperation, communication, and shared problem-solving.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Information Literacy Framework</h2>
+            <p>The methodology follows a structured model of information literacy using the <strong>AACOC</strong> evaluation model:</p>
+
+            <div class="info-box" style="margin-bottom: 20px;">
+                <h3>AACOC Model</h3>
+                <ul>
+                    <li><strong>A</strong> — Authority: Who created the information?</li>
+                    <li><strong>A</strong> — Accuracy: Is the information correct and verifiable?</li>
+                    <li><strong>C</strong> — Currency: How recent is the information?</li>
+                    <li><strong>O</strong> — Objectivity: Is the information biased or balanced?</li>
+                    <li><strong>C</strong> — Coverage: How thoroughly does it cover the topic?</li>
+                </ul>
+            </div>
+
+            <p>The framework guides learners through these key stages:</p>
+            <ul>
+                <li>Identifying information needs</li>
+                <li>Locating relevant information from appropriate sources</li>
+                <li>Evaluating sources using the AACOC model</li>
+                <li>Using information ethically and effectively</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            &copy; 2025 <span>Kings Educational Literacy Skills</span>. All rights reserved.
+        </div>
+
+    </main>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        });
+        overlay.addEventListener('click', () => {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('active');
+        });
+    </script>
+
+</body>
+</html>

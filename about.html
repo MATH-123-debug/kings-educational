@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | KINGS Educational Literacy Skills</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+    </button>
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <img src="logo.jpg" alt="KINGS Logo">
+            <h2>Kings Educational<br>Literacy Skills</h2>
+        </div>
+        <nav>
+            <a href="index.html"><span class="icon">🏠</span> Home</a>
+            <a href="about.html" class="active"><span class="icon">📖</span> About</a>
+            <a href="vision.html"><span class="icon">🎯</span> Vision & Mission</a>
+            <a href="principles.html"><span class="icon">⭐</span> Guiding Principles</a>
+            <a href="methodology.html"><span class="icon">🔬</span> Methodology</a>
+            <a href="ownership.html"><span class="icon">🏛️</span> Ownership</a>
+            <a href="contact.html"><span class="icon">📞</span> Contact</a>
+        </nav>
+        <div class="sidebar-footer">
+            &copy; 2025 Kings Educational Literacy Skills
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <div class="page-header">
+            <h1>About Us</h1>
+            <p>Who we are and what we stand for</p>
+        </div>
+
+        <div class="section">
+            <h2>About KINGS Educational Literacy Skills</h2>
+            <p>KINGS Educational Literacy Skills is an educational initiative dedicated to developing strong literacy and information skills among learners of all ages. The organization focuses on empowering individuals with the ability to read, write, communicate effectively, and think critically — skills that are essential for academic success and lifelong learning.</p>
+            <p>The program is built on the understanding that literacy goes beyond reading and writing; it includes speaking, listening, comprehension, and the ability to apply knowledge in real-life situations. These core skills are fundamental for personal growth, employability, and active participation in society.</p>
+            <p>The organization adopts modern teaching methods, combining traditional education with innovative and practical approaches to ensure learners understand and apply what they learn. It also promotes inclusive learning by making education accessible to students, adults, and underserved communities.</p>
+            <p>Our goal is to bridge literacy gaps, build confidence, and equip individuals with the skills needed to succeed academically, professionally, and socially. Literacy is a powerful tool that opens doors to opportunities and helps individuals fully engage with the world around them.</p>
+        </div>
+
+        <div class="section">
+            <h2>Geopolitical Location</h2>
+            <p>KINGS Educational Literacy Skills is located in southwestern Nigeria, one of the six geopolitical zones in the country.</p>
+            <table class="location-table">
+                <tr>
+                    <td>Country</td>
+                    <td>Nigeria</td>
+                </tr>
+                <tr>
+                    <td>Geopolitical Zone</td>
+                    <td>South-West</td>
+                </tr>
+                <tr>
+                    <td>State</td>
+                    <td>Ogun State</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="footer">
+            &copy; 2025 <span>Kings Educational Literacy Skills</span>. All rights reserved.
+        </div>
+
+    </main>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        });
+        overlay.addEventListener('click', () => {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('active');
+        });
+    </script>
+
+</body>
+</html>

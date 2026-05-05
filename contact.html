@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | KINGS Educational Literacy Skills</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+    </button>
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <img src="logo.jpg" alt="KINGS Logo">
+            <h2>Kings Educational<br>Literacy Skills</h2>
+        </div>
+        <nav>
+            <a href="index.html"><span class="icon">🏠</span> Home</a>
+            <a href="about.html"><span class="icon">📖</span> About</a>
+            <a href="vision.html"><span class="icon">🎯</span> Vision & Mission</a>
+            <a href="principles.html"><span class="icon">⭐</span> Guiding Principles</a>
+            <a href="methodology.html"><span class="icon">🔬</span> Methodology</a>
+            <a href="ownership.html"><span class="icon">🏛️</span> Ownership</a>
+            <a href="contact.html" class="active"><span class="icon">📞</span> Contact</a>
+        </nav>
+        <div class="sidebar-footer">
+            &copy; 2025 Kings Educational Literacy Skills
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <div class="page-header">
+            <h1>Contact Us</h1>
+            <p>Get in touch with KINGS Educational Literacy Skills</p>
+        </div>
+
+        <div class="section">
+            <h2>Reach Out to Us</h2>
+            <p>Contact information will be added here shortly. Please check back soon.</p>
+
+            <div class="info-box" style="margin-top: 24px;">
+                <h3>📍 Location</h3>
+                <p>Ogun State, South-West, Nigeria</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; 2025 <span>Kings Educational Literacy Skills</span>. All rights reserved.
+        </div>
+
+    </main>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        });
+        overlay.addEventListener('click', () => {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('active');
+        });
+    </script>
+
+</body>
+</html>

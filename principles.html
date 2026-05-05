@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guiding Principles | KINGS Educational Literacy Skills</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+    </button>
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <img src="logo.jpg" alt="KINGS Logo">
+            <h2>Kings Educational<br>Literacy Skills</h2>
+        </div>
+        <nav>
+            <a href="index.html"><span class="icon">🏠</span> Home</a>
+            <a href="about.html"><span class="icon">📖</span> About</a>
+            <a href="vision.html"><span class="icon">🎯</span> Vision & Mission</a>
+            <a href="principles.html" class="active"><span class="icon">⭐</span> Guiding Principles</a>
+            <a href="methodology.html"><span class="icon">🔬</span> Methodology</a>
+            <a href="ownership.html"><span class="icon">🏛️</span> Ownership</a>
+            <a href="contact.html"><span class="icon">📞</span> Contact</a>
+        </nav>
+        <div class="sidebar-footer">
+            &copy; 2025 Kings Educational Literacy Skills
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <div class="page-header">
+            <h1>Guiding Principles</h1>
+            <p>The values that drive everything we do</p>
+        </div>
+
+        <div class="section">
+            <h2>Our Core Values</h2>
+            <p>These seven principles form the foundation of KINGS Educational Literacy Skills and guide every program, decision, and interaction within our organization.</p>
+
+            <div class="principles-grid">
+                <div class="principle-card">
+                    <h3>🏆 Excellence</h3>
+                    <p>We are committed to delivering quality education and promoting high academic standards in all our programs.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>🌍 Accessibility</h3>
+                    <p>We believe literacy education should be available to everyone, regardless of background or status.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>✅ Integrity</h3>
+                    <p>We uphold honesty, transparency, and ethical practices in all our activities and engagements.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>💡 Innovation</h3>
+                    <p>We embrace modern teaching methods and technologies to enhance and enrich learning experiences.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>📚 Lifelong Learning</h3>
+                    <p>We encourage continuous personal and intellectual development beyond the classroom walls.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>🤝 Inclusiveness</h3>
+                    <p>We respect diversity and create a supportive, welcoming environment for all learners.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>💪 Empowerment</h3>
+                    <p>We equip learners with the skills and confidence needed to succeed academically and socially.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; 2025 <span>Kings Educational Literacy Skills</span>. All rights reserved.
+        </div>
+
+    </main>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        });
+        overlay.addEventListener('click', () => {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('active');
+        });
+    </script>
+
+</body>
+</html>

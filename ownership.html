@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ownership | KINGS Educational Literacy Skills</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+    </button>
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <img src="logo.jpg" alt="KINGS Logo">
+            <h2>Kings Educational<br>Literacy Skills</h2>
+        </div>
+        <nav>
+            <a href="index.html"><span class="icon">🏠</span> Home</a>
+            <a href="about.html"><span class="icon">📖</span> About</a>
+            <a href="vision.html"><span class="icon">🎯</span> Vision & Mission</a>
+            <a href="principles.html"><span class="icon">⭐</span> Guiding Principles</a>
+            <a href="methodology.html"><span class="icon">🔬</span> Methodology</a>
+            <a href="ownership.html" class="active"><span class="icon">🏛️</span> Ownership</a>
+            <a href="contact.html"><span class="icon">📞</span> Contact</a>
+        </nav>
+        <div class="sidebar-footer">
+            &copy; 2025 Kings Educational Literacy Skills
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <div class="page-header">
+            <h1>Ownership</h1>
+            <p>The foundation and leadership behind KINGS Educational Literacy Skills</p>
+        </div>
+
+        <div class="section">
+            <h2>About the Organization</h2>
+            <p>KINGS Educational Literacy Skills is a privately owned educational initiative established to promote information literacy, academic excellence, and lifelong learning skills among students and the wider community.</p>
+        </div>
+
+        <div class="section">
+            <h2>Founder & Proprietor</h2>
+            <div class="info-box">
+                <h3>Kingsley Eworo</h3>
+                <p>The organization is owned and founded by <strong>Kingsley Eworo</strong>, who serves as the:</p>
+                <ul style="margin-top: 10px;">
+                    <li>Vision bearer of the initiative</li>
+                    <li>Chief administrator and decision-maker</li>
+                    <li>Developer of programs and strategic direction</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Nature of Ownership</h2>
+            <p>KINGS Educational Literacy Skills operates as:</p>
+            <ul>
+                <li>A <strong>sole proprietorship</strong></li>
+                <li>Independently managed and controlled by the founder</li>
+            </ul>
+            <p>This structure allows for flexibility, innovation, and quick decision-making in program implementation — ensuring the organization can respond swiftly to the needs of its learners and community.</p>
+        </div>
+
+        <div class="footer">
+            &copy; 2025 <span>Kings Educational Literacy Skills</span>. All rights reserved.
+        </div>
+
+    </main>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        });
+        overlay.addEventListener('click', () => {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('active');
+        });
+    </script>
+
+</body>
+</html>
